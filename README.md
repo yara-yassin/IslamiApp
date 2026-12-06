@@ -12,3 +12,7 @@ The app provides a collection of essential Islamic features in one place, includ
 - **Islamic Radio:** Listen to Islamic radio broadcasts.
 
 Built with Flutter, focusing on a clean, user-friendly interface and a smooth experience to make daily Islamic practices easier and more accessible.
+
+
+Demo Link:
+https://drive.google.com/file/d/1pv-wHdRY1nyy6qDe1o4ChbmnWalRLdeI/view?usp=sharing
